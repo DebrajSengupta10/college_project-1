@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.testimonial-section {
+  padding: 60px 20px;
+  
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.title {
+  font-size: 40px;
+  margin: 10px 0 40px;
+  color: #000000;
+}
+
+.title span {
+  color: #3bb39e;
+  font-style: italic;
+}
+
+/* GRID */
+.grid {
+  column-count: 3;
+  column-gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARD */
+.card1 {
+  background: #e9e4db;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  display: inline-block;
+  width: 100%;
+  text-align: left;
+  overflow: hidden;
+}
+
+/* TEXT CARD */
+.text-card1 {
+  padding: 20px;
+}
+
+.stars {
+  color: #3bb39e;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.review {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.divider {
+  border-top: 1px dashed #999;
+  margin: 15px 0;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.name span {
+  font-weight: 400;
+  color: #777;
+  margin-left: 5px;
+}
+
+/* VIDEO CARD */
+.video-card1 {
+  position: relative;
+}
+
+.video-card1 img {
+  width: 100%;
+ 
+  object-fit: cover;
+}
+
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+}
+

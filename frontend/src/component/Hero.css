@@ -1,0 +1,129 @@
+.main-div {
+    width: 90%;
+    border-radius: 20px;
+    background-color: rgba(122, 117, 117, 0.15);
+    backdrop-filter: blur(3px);
+    box-shadow: 0 0 10px 5px #54dd4470;
+    margin: 0 auto;
+}
+
+
+
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+
+}
+
+
+.custom-pill {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    padding: 10px 24px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    /* soft light border */
+    border-radius: 40px;
+
+    /* pill shape */
+    background: rgba(255, 255, 255, 0.15);
+    /* slight frosted tint */
+    backdrop-filter: blur(6px);
+    /* optional: glass effect */
+    -webkit-backdrop-filter: blur(6px);
+
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.custom-pill:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.9);
+}
+
+
+/* Main container */
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertical center */
+    align-items: center;
+    /* horizontal center */
+    text-align: center;
+
+
+    /* full screen height */
+    padding: 20px;
+}
+
+/* Heading */
+.info h1 {
+    font-size: 30px;
+    font-weight: 700;
+
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+/* Sub text */
+.info h4 {
+    font-size: 12px;
+
+    max-width: 700px;
+    color: #01070d;
+    /* soft gray */
+}
+
+.wrapper2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.b-1 {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 24px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    /* soft light border */
+    border-radius: 40px;
+    margin-bottom: 20px;
+
+    /* pill shape */
+    /* background: rgba(255, 255, 255, 0.15); */
+    /* slight frosted tint */
+    backdrop-filter: blur(6px);
+    /* optional: glass effect */
+    -webkit-backdrop-filter: blur(6px);
+
+    color: rgb(8, 8, 8);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.b-1:hover {
+    background: rgba(255, 255, 255, 0.25);
+    /* brighter glass */
+    border-color: white;
+    /* stronger border */
+    transform: translateY(-3px);
+    /* subtle lift */
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+    /* soft glow */
+}

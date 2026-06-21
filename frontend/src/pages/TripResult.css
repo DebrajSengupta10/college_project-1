@@ -1,0 +1,380 @@
+/* TripResult.css */
+
+.results-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results-header {
+  background: white;
+  padding: 20px 24px;
+  border-radius: 12px;
+  border: 1px solid #e8edf2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 20px;
+}
+
+.results-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.results-header .trip-meta {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.results-header .trip-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.results-header .trip-meta .separator {
+  color: #d0dce8;
+}
+
+.results-header .action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.results-header .action-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  border: 1px solid #d0dce8;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: inherit;
+}
+
+.results-header .action-btn:hover {
+  background: #f5f7fa;
+  border-color: #b0c0d0;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.results-header .action-btn:active {
+  transform: translateY(0);
+}
+
+.results-header .action-btn.copied {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  color: #2e7d32;
+}
+
+.results-header .action-btn.primary {
+  background: #4a90e2;
+  border-color: #4a90e2;
+  color: white;
+}
+
+.results-header .action-btn.primary:hover {
+  background: #357abd;
+  border-color: #357abd;
+}
+
+.results-header .action-btn.primary:active {
+  background: #2a6bb8;
+}
+
+.results-content {
+  background: #fafbfc;
+  height: auto;
+  padding: 28px 32px;
+  border-radius: 12px;
+  border: 1px solid #e8edf2;
+  min-height: 200px;
+  transition: all 0.3s ease;
+}
+
+.results-content .loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 40px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.results-content .spinner {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border: 3px solid #e8edf2;
+  border-top: 3px solid #4a90e2;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.results-content .itinerary-text {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #2c3e50;
+}
+
+/* Itinerary formatting styles */
+.itinerary-text h2 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  font-size: 22px;
+  font-weight: 600;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e8edf2;
+}
+
+.itinerary-text h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #34495e;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.itinerary-text h4 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  color: #34495e;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.itinerary-text p {
+  margin: 8px 0;
+  line-height: 1.8;
+}
+
+.itinerary-text strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.itinerary-text ul,
+.itinerary-text ol {
+  margin: 8px 0;
+  padding-left: 24px;
+}
+
+.itinerary-text li {
+  margin: 4px 0;
+  list-style: none;
+}
+
+.itinerary-text li::before {
+  content: "• ";
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+.itinerary-text .empty-line {
+  height: 8px;
+}
+
+/* Error state */
+.error-container {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.error-container h2 {
+  color: #2c3e50;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.error-container p {
+  color: #666;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.error-container .error-btn {
+  padding: 10px 24px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+
+.error-container .error-btn:hover {
+  background: #357abd;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .results-section {
+    padding: 16px 12px;
+  }
+
+  .results-header {
+    padding: 16px;
+  }
+
+  .results-header .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .results-header h2 {
+    font-size: 20px;
+  }
+
+  .results-header .trip-meta {
+    font-size: 13px;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .results-header .trip-meta .separator {
+    display: none;
+  }
+
+  .results-header .action-buttons {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .results-header .action-btn {
+    font-size: 12px;
+    padding: 5px 10px;
+    flex: 1;
+    justify-content: center;
+    min-width: 60px;
+  }
+
+  .results-content {
+    padding: 16px;
+  }
+
+  .results-content .itinerary-text {
+    font-size: 14px;
+  }
+
+  .itinerary-text h2 {
+    font-size: 19px;
+  }
+
+  .itinerary-text h3 {
+    font-size: 16px;
+  }
+
+  .itinerary-text h4 {
+    font-size: 14px;
+  }
+
+  .error-container {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .results-header .action-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+    min-width: 50px;
+  }
+
+  .results-content {
+    padding: 12px;
+  }
+
+  .results-content .itinerary-text {
+    font-size: 13px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .results-section {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .results-header {
+    border: 1px solid #ddd;
+    box-shadow: none;
+    page-break-after: avoid;
+  }
+
+  .results-header .action-buttons {
+    display: none !important;
+  }
+
+  .results-content {
+    background: white;
+    border: 1px solid #ddd;
+    page-break-before: avoid;
+  }
+
+  .results-content .itinerary-text {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #000;
+  }
+
+  .itinerary-text h2,
+  .itinerary-text h3,
+  .itinerary-text h4 {
+    page-break-after: avoid;
+  }
+
+  .itinerary-text h2 {
+    font-size: 18px;
+  }
+
+  .itinerary-text h3 {
+    font-size: 15px;
+  }
+
+  .itinerary-text h4 {
+    font-size: 13px;
+  }
+
+  .results-content .spinner {
+    display: none;
+  }
+}

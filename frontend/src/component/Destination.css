@@ -1,0 +1,94 @@
+.text{
+  text-align: center;
+  
+  
+
+}
+
+.travel-section {
+  width: 100%;
+  margin-bottom: 80px;
+   padding: 40px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cards {
+  display: flex;
+  gap: 70px;
+}
+
+.card {
+  position: relative;
+  width: 250px;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: rotate(-5deg);
+  transition: 0.3s ease;
+  animation: float 4s ;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* different tilt for each card */
+.card-1 {
+  transform: rotate(3deg);
+}
+.card-2 {
+  transform: rotate(-3deg);
+}
+.card-3 {
+  transform: rotate(5deg);
+}
+
+/* floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(-5deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(-5deg);
+  }
+}
+
+/* adjust animation delay for each card */
+.card-0 {
+  animation-delay: 0s;
+}
+.card-1 {
+  animation-delay: 0.5s;
+}
+.card-2 {
+  animation-delay: 1s;
+}
+.card-3 {
+  animation-delay: 1.5s;
+}
+
+.tag {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: #3bb39e;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* hover effect */
+.card:hover {
+  transform: scale(1.05) rotate(0deg);
+}
